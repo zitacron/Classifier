@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+graphify-out/
+data/
+demo/
+runs/
+*.pt
+*.pth
+*.safetensors
+*.log
+.env
+hf_token
+sample-data/
+*.pt.tmp
